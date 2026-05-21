@@ -1,0 +1,28 @@
+name: competitor-gtm-audit-v1
+version: 1.0.0
+description: Produce a source-backed competitor GTM audit in 15 minutes using public signals only.
+owner: GTM Engineering
+mode: interview-safe-v1
+inputs:
+  - competitor_name
+  - audience
+  - research_goal
+  - timebox_minutes
+  - sources_checked
+  - evidence_items
+outputs:
+  - tools_identified
+  - gtm_motion_and_priorities
+  - recommendation
+  - sources_checked
+guardrails:
+  - Use public sources only.
+  - Separate observed facts from inferred conclusions.
+  - Every material claim must cite a source.
+  - Label every evidence item as confirmed, likely, or inferred.
+  - Keep final output simple enough for non-technical leaders.
+non_goals:
+  - Full stack discovery
+  - Background crawling
+  - Autonomous scraping
+  - Unreviewed publishing

@@ -1,0 +1,23 @@
+﻿name: vp-marketing-competitor-gtm-audit
+version: 1.0.0
+owner: [Company]
+persona: VP of Marketing
+purpose: Run a fast competitor GTM audit on any mainstream AI tool by changing only the competitor name.
+inputs:
+  - competitor_name
+optional_inputs:
+  - campaign_context
+  - target_segment
+  - quarter_or_planning_cycle
+outputs:
+  - tools_identified
+  - gtm_motion_and_priorities
+  - recommendation_for_company
+  - sources_checked
+guardrails:
+  - public sources only
+  - official sources first
+  - facts separated from inference
+  - confidence labels required
+  - simple English only
+  - output must match template

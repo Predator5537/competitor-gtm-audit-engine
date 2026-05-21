@@ -1,0 +1,39 @@
+﻿{
+  "version": "1.0.0",
+  "competitor_name": "Aikido",
+  "audience": "VP of Marketing at [Company]",
+  "timebox_minutes": 15,
+  "sources_checked": [
+    "Official website",
+    "Official careers page",
+    "Product page",
+    "Docs / integrations page"
+  ],
+  "evidence_items": [
+    {
+      "category": "careers",
+      "signal": "HubSpot appears in marketing automation hiring context",
+      "source": "Official careers page / job description",
+      "evidence_snippet": "Marketing automation responsibilities reference lifecycle and nurture workflow ownership",
+      "confidence": "confirmed",
+      "gtm_implication": "Lifecycle marketing and conversion efficiency appear to be active priorities"
+    },
+    {
+      "category": "product",
+      "signal": "Free-trial or self-serve onboarding path is visible",
+      "source": "Official product / demo flow",
+      "evidence_snippet": "User can start directly in product without only requesting sales contact",
+      "confidence": "likely",
+      "gtm_implication": "GTM motion likely includes product-led acquisition with sales assist for expansion"
+    },
+    {
+      "category": "docs",
+      "signal": "Integration and workflow depth is emphasized",
+      "source": "Official docs / integration page",
+      "evidence_snippet": "Multiple operational integrations suggest embed-into-workflow positioning",
+      "confidence": "likely",
+      "gtm_implication": "Buyer value is tied to operational fit, not only top-of-funnel messaging"
+    }
+  ],
+  "recommendation": "[Company] should double down on persona-specific competitive content for Engineering, Security, and Legal instead of copying broad AI security messaging."
+}
